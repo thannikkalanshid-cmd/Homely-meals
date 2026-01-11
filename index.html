@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link href="styles.css" rel="stylesheet">
+  </head>
+  <body>
+
+
+<nav class="navbar navbar-expand-lg bg-warning fixed-top">
+  <div class="container-fluid aa">
+    <a class="navbar-brand fw-bold text-white fw-bold" href="#">Homely Meals</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-link " aria-current="page" href="#carouselExampleCaptions">Home</a>
+        <a class="nav-link" href="#product-cards">Order Now</a>
+        <a class="nav-link" href="#footer">Contact Us</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+<!-- CAROUSEL -->
+<div id="carouselExampleCaptions" class="carousel slide ab">
+  <div class="carousel-indicators">
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"></button>
+    <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"></button>
+  </div>
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <img src="images/pure-veg-indian-catering-scaled.webp" class="d-block w-100" alt="DESIGNER">
+      <div class="carousel-caption d-none d-md-block">
+        <h5>VEG-ITEMS</h5>
+        <p>A harmful welcome to the world of spiceness.</p>
+      </div>
+    </div>
+    <div class="carousel-item">
+      <img src="images/wp7428145.webp" class="d-block w-100" alt="MIDDLE EASTERN">
+      <div class="carousel-caption d-none d-md-block">
+        <h5 style="color: black;">NON-VEG ITEMS</h5>
+        <p style="color: black;">A harmful welcome to the world of spiceness.</p>
+      </div>
+    </div>
+  </div>
+  <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide="next">
+    <span class="carousel-control-next-icon"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div>
+
+<!-- SECTION TITLE -->
+<div class="container text-center my-5">
+  <h2 class="fw-bold">Today's  Special</h2>
+  <p class="text-muted">Homely food is the warm embrace of tradition, served on a plate with love and simplicity</p>
+</div>
+
+<!-- PRODUCT CARDS -->
+<div id="product-cards" class="container">
+  <div class="row g-4"> 
+    
+    <div class="col-12 col-sm-6 col-md-4">
+      <div class="card h-100">
+        <img src="images/istockphoto-1158578874-170667a.webp" class="card-img-top" alt="TOM FORD">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Veg-Platter</Veg-Platter></h5>
+          <p class="card-text">A platter with harmonious blend of flavours.</p>
+          <h5 class="card-title mt-auto">Rs: 699</h5>
+          <button class="btn btn-dark w-100 mt-2" onclick="orderNow()">
+  Order Now
+</button>
+
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-12 col-sm-6 col-md-4">
+      <div class="card h-100">
+        <img src="images/paneer_resized.webp" class="card-img-top" alt="LATTAFA">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Kadai-paneer</h5>
+          <p class="card-text">Cooked in spicy and aromatic blend of freshly ground kadai masala.</p>
+          <h5 class="card-title mt-auto">Rs: 299</h5>
+         <button class="btn btn-dark w-100 mt-2" onclick="orderNow()">
+  Order Now
+</button>
+
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-12 col-sm-6 col-md-4">
+      <div class="card h-100">
+        <img src="images/soup_resized.webp" class="card-img-top" alt="HAWAS">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Pav-bhaji</h5>
+          <p class="card-text">A flavorful and statisfying meal.</p>
+          <h5 class="card-title mt-auto">Rs: 99</h5>
+         <button class="btn btn-dark w-100 mt-2" onclick="orderNow()">
+  Order Now
+</button>
+
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-12 col-sm-6 col-md-4">
+      <div class="card h-100">
+        <img src="images/biryani_resized.webp" class="card-img-top" alt="NISHANE">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Biriyani</h5>
+          <p class="card-text">A rich and complex dish.</p>
+          <h5 class="card-title mt-auto">Rs: 199</h5>
+          <button class="btn btn-dark w-100 mt-2" onclick="orderNow()">
+  Order Now
+</button>
+
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-12 col-sm-6 col-md-4">
+      <div class="card h-100">
+        <img src="images/chicken_fry_resized.webp" class="card-img-top" alt="VERSACE">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Chiken-kondattam</h5>
+          <p class="card-text">A dish with lot of flavours.</p>
+          <h5 class="card-title mt-auto">Rs: 149</h5>
+       <button class="btn btn-dark w-100 mt-2" onclick="orderNow()">
+  Order Now
+</button>
+
+        </div>
+      </div>
+    </div>
+    
+    <div class="col-12 col-sm-6 col-md-4">
+      <div class="card h-100">
+        <img src="images/beef_fry_clean_resized.webp" class="card-img-top" alt="KHAMRAH">
+        <div class="card-body d-flex flex-column">
+          <h5 class="card-title">Beef-dry fry</h5>
+          <p class="card-text">A dried meat with a bit of spiceness.</p>
+          <h5 class="card-title mt-auto">Rs: 199</h5>
+         <button class="btn btn-dark w-100 mt-2" onclick="orderNow()">
+  Order Now
+</button>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer id="footer" class="bg-dark text-white pt-5">
+  <div class="container">
+    <div class="row text-center text-md-start">
+
+      <!-- Brand Info -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Homely Meals</h5>
+        <p class="small">
+          Eat tasty n maintain your health.
+        </p>
+      </div>
+
+      <!-- Contact Info -->
+      <div class="col-md-4 mb-4">
+        <h6 class="fw-bold">Contact Us</h6>
+        <p class="small mb-1"> Kerala, India</p>
+        <p class="small mb-1">📞 +91 7012628516</p>
+        <p class="small mb-0">✉️ support@Homelymeals.com</p>
+      </div>
+
+      <!-- Social Media -->
+      <div class="col-md-4 mb-4 text-md-end text-center">
+         <a href="https://www.instagram.com/" target="_blank" class="text-white fs-4 me-3"> <i class="bi bi-instagram"></i></a> 
+        <a href="https://facebook.com/" target="_blank" class="text-white fs-4 me-3">  <i class="bi bi-facebook"></i></a>
+        <a href="https://wa.me/918848816719" target="_blank" class="text-white fs-4 me-3"> <i class="bi bi-whatsapp"></i></a>
+      </div>
+
+    </div>
+
+    <hr class="border-secondary">
+
+    <div class="text-center small pb-3">
+      © 2026 <strong>Homely Meals</strong>. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script>
+  function orderNow() {
+    alert("✅ Ordered successfully! Eat healthy stay fit.");
+  }
+</script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>
